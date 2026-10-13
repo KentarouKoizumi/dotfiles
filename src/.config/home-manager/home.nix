@@ -58,7 +58,7 @@
   };
 
   home.sessionPath = [
-    "$HOME/.vite-plus/bin"
+    "$HOME/.local/share/vite-plus/bin"
     "$HOME/.nix-profile/bin"
     "$HOME/.local/bin"
     "$HOME/.bun/bin"
@@ -84,8 +84,8 @@
     interactiveShellInit = ''
       eval (direnv hook fish)
 
-      if test -f "$HOME/.vite-plus/env.fish"
-        source "$HOME/.vite-plus/env.fish"
+      if test -f "$HOME/.config/.vite-plus/env.fish"
+        source "$HOME/.config/vite-plus/env.fish"
       end
 
       set -g fish_key_bindings fish_vi_key_bindings
