@@ -40,6 +40,7 @@
     gcc
     pnpm
     nodejs
+    tree
 
     drawio
 
@@ -84,9 +85,7 @@
     interactiveShellInit = ''
       eval (direnv hook fish)
 
-      if test -f "$HOME/.config/.vite-plus/env.fish"
-        source "$HOME/.config/vite-plus/env.fish"
-      end
+      source "$HOME/.config/vite-plus/env.fish"
 
       set -g fish_key_bindings fish_vi_key_bindings
       set -g fish_sequence_key_delay_ms 200

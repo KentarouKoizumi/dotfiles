@@ -112,18 +112,8 @@ return {
         },
       })
 
-      vim.lsp.config("ts_ls", {
+      vim.lsp.config("tsc", {
         capabilities = capabilities,
-        settings = {
-          typescript = {
-            implementationsCodeLens = { enabled = true },
-            referencesCodeLens = { enabled = true },
-          },
-          javascript = {
-            implementationsCodeLens = { enabled = true },
-            referencesCodeLens = { enabled = true },
-          },
-        },
       })
 
       vim.lsp.config("tailwindcss", {
@@ -156,7 +146,7 @@ return {
 
       vim.lsp.enable("lua_ls")
       vim.lsp.enable("pyright")
-      vim.lsp.enable("ts_ls")
+      vim.lsp.enable("tsc")
       vim.lsp.enable("tailwindcss")
       vim.lsp.enable("csharp_ls")
       vim.lsp.enable("docker_compose_language_service")
